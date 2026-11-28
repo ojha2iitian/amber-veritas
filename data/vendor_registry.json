@@ -1,0 +1,22 @@
+{
+    "vendors": {
+        "apex": {
+            "name": "Apex Switchgear",
+            "osha_emr": 0.9,
+            "bonding_limit": 1000000,
+            "certs": ["UL-1558", "IEEE-C37"]
+        },
+        "voltcore": {
+            "name": "VoltCore Solutions",
+            "osha_emr": 0.85,
+            "bonding_limit": 2000000,
+            "certs": ["UL-1558", "IEEE-C37"]
+        },
+        "titan": {
+            "name": "Titan Engineering",
+            "osha_emr": 0.95,
+            "bonding_limit": 500000,
+            "certs": ["IEEE-C37"]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "freight_multiplier": 1.05,
+    "insurance_multiplier": 1.02,
+    "crane_offloading_allowance": 2500.0,
+    "seismic_calc_allowance": 1500.0,
+    "factory_witness_test_allowance": 3000.0,
+    "power_factor_default": 0.85
+}

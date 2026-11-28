@@ -1,0 +1,13 @@
+{
+    "alternatives": [
+        {
+            "oem": "VoltCore-Alt",
+            "model": "VC-MV-138-65-X",
+            "rated_voltage_kv": 13.8,
+            "kaic": 65,
+            "lead_time_weeks": 10,
+            "cost": 479500,
+            "footprint_m": 4.2
+        }
+    ]
+}
