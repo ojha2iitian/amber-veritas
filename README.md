@@ -1,7 +1,7 @@
 # 🛡️ AMBER-VERITAS
 
 ### Neuro-Symbolic Vertical Agent Suite for High-Stakes Construction Procurement
-**1st-Place Submission for Track 03: Vertical Agents | Kaya AI Grand Challenge**
+Submission for Track 03: Vertical Agents | Kaya AI Grand Challenge**
 
 ---
 
